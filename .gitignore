@@ -1,0 +1,15 @@
+# Working folders from the intake step - not part of the website
+scrape-raw/
+images/site-scrape/
+images/facebook/
+images/reference/
+images/logo.png
+images/logo-wordmark.png
+
+# Internal project notes
+context.md
+
+# OS noise
+desktop.ini
+Thumbs.db
+.DS_Store
